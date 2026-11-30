@@ -1,20 +1,20 @@
 {
   "signature": "Δ9Φ963-PUBLIC-MUSIC-STREAM-v1",
   "artist": "Excavationpro",
-  "generated_at": "2026-11-26T08:45:06.031302+00:00",
+  "generated_at": "2026-11-30T05:36:27.882664+00:00",
   "bitrate": "160k",
   "stream_dir": "I:\\E Drive\\MUSIC_VAULT\\public_stream",
   "stats": {
-    "playlist_tracks": 11404,
-    "encoded_or_ready": 11404,
-    "remote_streams": 11404,
-    "total_stream_bytes": 47546704795,
+    "playlist_tracks": 11406,
+    "encoded_or_ready": 11406,
+    "remote_streams": 11406,
+    "total_stream_bytes": 47553461717,
     "total_stream_gb": 47.55,
     "failed": 0,
     "last_ingest": {
-      "utc": "2026-11-26T08:45:06.034004+00:00",
-      "added_or_updated": 1,
-      "source": "C:\\Users\\justi\\Music\\Signal\\portal\\music_uploads\\03aeb9d58177"
+      "utc": "2026-11-30T05:36:27.884860+00:00",
+      "added_or_updated": 2,
+      "source": "C:\\Users\\justi\\Music\\Signal\\portal\\music_uploads\\86ac22c3c406"
     }
   },
   "public_base_url": "https://huggingface.co/datasets/DeepSeekOracle/excavationpro-music-stream/resolve/main/stream",
@@ -156274,8 +156274,50 @@
       "added_utc": "2026-11-26T08:44:53.806824+00:00",
       "source": "C:\\Users\\justi\\Music\\Signal\\portal\\music_uploads\\03aeb9d58177\\Fine feat Justin Helmer.wav",
       "action": "encode-160k"
+    },
+    {
+      "sha256": "5b9a13ae6a9d4b321b0b102865b4da0d991640338bf4a8e89a8dc5dd233b6eec",
+      "title": "Memories in Color",
+      "aliases": [
+        "Memories in Color",
+        "Memories in Color",
+        "Singles"
+      ],
+      "isrcs": [],
+      "size": 3379245,
+      "stream_file": "5b9a13ae6a9d4b321b0b102865b4da0d991640338bf4a8e89a8dc5dd233b6eec.mp3",
+      "local_stream": "I:\\E Drive\\MUSIC_VAULT\\public_stream\\5b\\5b9a13ae6a9d4b321b0b102865b4da0d991640338bf4a8e89a8dc5dd233b6eec.mp3",
+      "stream_url": "https://huggingface.co/datasets/DeepSeekOracle/excavationpro-music-stream/resolve/main/stream/5b/5b9a13ae6a9d4b321b0b102865b4da0d991640338bf4a8e89a8dc5dd233b6eec.mp3",
+      "hf_path": "stream/5b/5b9a13ae6a9d4b321b0b102865b4da0d991640338bf4a8e89a8dc5dd233b6eec.mp3",
+      "album": "Singles",
+      "artist": "Excavationpro",
+      "moniker": "",
+      "added_utc": "2026-11-30T05:36:02.546002+00:00",
+      "source": "C:\\Users\\justi\\Music\\Signal\\portal\\music_uploads\\86ac22c3c406\\Memories in Color.wav",
+      "action": "encode-160k"
+    },
+    {
+      "sha256": "8a0a95cf36f0b406cecf039909720d9b84a7c52476dead483d8bfdd7ad06c11a",
+      "title": "Memories in Color (HD)",
+      "aliases": [
+        "Memories in Color (HD)",
+        "Memories in Color (HD)",
+        "Singles"
+      ],
+      "isrcs": [],
+      "size": 3377677,
+      "stream_file": "8a0a95cf36f0b406cecf039909720d9b84a7c52476dead483d8bfdd7ad06c11a.mp3",
+      "local_stream": "I:\\E Drive\\MUSIC_VAULT\\public_stream\\8a\\8a0a95cf36f0b406cecf039909720d9b84a7c52476dead483d8bfdd7ad06c11a.mp3",
+      "stream_url": "https://huggingface.co/datasets/DeepSeekOracle/excavationpro-music-stream/resolve/main/stream/8a/8a0a95cf36f0b406cecf039909720d9b84a7c52476dead483d8bfdd7ad06c11a.mp3",
+      "hf_path": "stream/8a/8a0a95cf36f0b406cecf039909720d9b84a7c52476dead483d8bfdd7ad06c11a.mp3",
+      "album": "Singles",
+      "artist": "Excavationpro",
+      "moniker": "",
+      "added_utc": "2026-11-30T05:36:04.084061+00:00",
+      "source": "C:\\Users\\justi\\Music\\Signal\\portal\\music_uploads\\86ac22c3c406\\Memories in Color (HD).wav",
+      "action": "encode-160k"
     }
   ],
   "hf_dataset": "https://huggingface.co/datasets/DeepSeekOracle/excavationpro-music-stream",
-  "published_at": "2026-11-26T08:45:06.031312+00:00"
+  "published_at": "2026-11-30T05:36:27.882675+00:00"
 }

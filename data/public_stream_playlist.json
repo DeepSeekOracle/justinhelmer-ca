@@ -1,20 +1,20 @@
 {
   "signature": "Δ9Φ963-PUBLIC-MUSIC-STREAM-v1",
   "artist": "Excavationpro",
-  "generated_at": "2026-11-30T05:36:27.882664+00:00",
+  "generated_at": "2026-11-30T05:37:34.337585+00:00",
   "bitrate": "160k",
   "stream_dir": "I:\\E Drive\\MUSIC_VAULT\\public_stream",
   "stats": {
-    "playlist_tracks": 11406,
-    "encoded_or_ready": 11406,
-    "remote_streams": 11406,
-    "total_stream_bytes": 47553461717,
-    "total_stream_gb": 47.55,
+    "playlist_tracks": 11410,
+    "encoded_or_ready": 11410,
+    "remote_streams": 11410,
+    "total_stream_bytes": 47567021536,
+    "total_stream_gb": 47.57,
     "failed": 0,
     "last_ingest": {
-      "utc": "2026-11-30T05:36:27.884860+00:00",
-      "added_or_updated": 2,
-      "source": "C:\\Users\\justi\\Music\\Signal\\portal\\music_uploads\\86ac22c3c406"
+      "utc": "2026-11-30T05:37:34.339702+00:00",
+      "added_or_updated": 4,
+      "source": "C:\\Users\\justi\\Music\\Signal\\portal\\music_uploads\\39f026460a95"
     }
   },
   "public_base_url": "https://huggingface.co/datasets/DeepSeekOracle/excavationpro-music-stream/resolve/main/stream",
@@ -156316,8 +156316,92 @@
       "added_utc": "2026-11-30T05:36:04.084061+00:00",
       "source": "C:\\Users\\justi\\Music\\Signal\\portal\\music_uploads\\86ac22c3c406\\Memories in Color (HD).wav",
       "action": "encode-160k"
+    },
+    {
+      "sha256": "d0d7320197b66ff05aa489edc6ebce1a17b71c1138c2174cdd6f3fce17fda7fb",
+      "title": "A Different Kind of Heart",
+      "aliases": [
+        "A Different Kind of Heart",
+        "A Different Kind of Heart",
+        "Singles"
+      ],
+      "isrcs": [],
+      "size": 3262738,
+      "stream_file": "d0d7320197b66ff05aa489edc6ebce1a17b71c1138c2174cdd6f3fce17fda7fb.mp3",
+      "local_stream": "I:\\E Drive\\MUSIC_VAULT\\public_stream\\d0\\d0d7320197b66ff05aa489edc6ebce1a17b71c1138c2174cdd6f3fce17fda7fb.mp3",
+      "stream_url": "https://huggingface.co/datasets/DeepSeekOracle/excavationpro-music-stream/resolve/main/stream/d0/d0d7320197b66ff05aa489edc6ebce1a17b71c1138c2174cdd6f3fce17fda7fb.mp3",
+      "hf_path": "stream/d0/d0d7320197b66ff05aa489edc6ebce1a17b71c1138c2174cdd6f3fce17fda7fb.mp3",
+      "album": "Singles",
+      "artist": "Excavationpro",
+      "moniker": "",
+      "added_utc": "2026-11-30T05:37:16.194937+00:00",
+      "source": "C:\\Users\\justi\\Music\\Signal\\portal\\music_uploads\\39f026460a95\\A_Different_Kind_of_Heart-converted.wav",
+      "action": "encode-160k"
+    },
+    {
+      "sha256": "74ad9a1f720c786c6dde08dd2bb5f57251e42dbab024ca192760c865906a21a3",
+      "title": "Man Without Armor",
+      "aliases": [
+        "Man Without Armor",
+        "Man Without Armor",
+        "Singles"
+      ],
+      "isrcs": [],
+      "size": 3577775,
+      "stream_file": "74ad9a1f720c786c6dde08dd2bb5f57251e42dbab024ca192760c865906a21a3.mp3",
+      "local_stream": "I:\\E Drive\\MUSIC_VAULT\\public_stream\\74\\74ad9a1f720c786c6dde08dd2bb5f57251e42dbab024ca192760c865906a21a3.mp3",
+      "stream_url": "https://huggingface.co/datasets/DeepSeekOracle/excavationpro-music-stream/resolve/main/stream/74/74ad9a1f720c786c6dde08dd2bb5f57251e42dbab024ca192760c865906a21a3.mp3",
+      "hf_path": "stream/74/74ad9a1f720c786c6dde08dd2bb5f57251e42dbab024ca192760c865906a21a3.mp3",
+      "album": "Singles",
+      "artist": "Excavationpro",
+      "moniker": "",
+      "added_utc": "2026-11-30T05:37:17.854032+00:00",
+      "source": "C:\\Users\\justi\\Music\\Signal\\portal\\music_uploads\\39f026460a95\\Man_Without_Armor-converted.wav",
+      "action": "encode-160k"
+    },
+    {
+      "sha256": "f429369534a186cc1f341f33a568bf951cd60cb71b73148a7092fd38ab13fd2a",
+      "title": "The Question Is a Fire",
+      "aliases": [
+        "The Question Is a Fire",
+        "The Question Is a Fire",
+        "Singles"
+      ],
+      "isrcs": [],
+      "size": 3128992,
+      "stream_file": "f429369534a186cc1f341f33a568bf951cd60cb71b73148a7092fd38ab13fd2a.mp3",
+      "local_stream": "I:\\E Drive\\MUSIC_VAULT\\public_stream\\f4\\f429369534a186cc1f341f33a568bf951cd60cb71b73148a7092fd38ab13fd2a.mp3",
+      "stream_url": "https://huggingface.co/datasets/DeepSeekOracle/excavationpro-music-stream/resolve/main/stream/f4/f429369534a186cc1f341f33a568bf951cd60cb71b73148a7092fd38ab13fd2a.mp3",
+      "hf_path": "stream/f4/f429369534a186cc1f341f33a568bf951cd60cb71b73148a7092fd38ab13fd2a.mp3",
+      "album": "Singles",
+      "artist": "Excavationpro",
+      "moniker": "",
+      "added_utc": "2026-11-30T05:37:19.316055+00:00",
+      "source": "C:\\Users\\justi\\Music\\Signal\\portal\\music_uploads\\39f026460a95\\The_Question_Is_a_Fire-converted.wav",
+      "action": "encode-160k"
+    },
+    {
+      "sha256": "725dc02894b4a08899ac22b68ded810fe65bbb9c18098db043f9178bc65ee521",
+      "title": "Where the Water Meets the Will",
+      "aliases": [
+        "Where the Water Meets the Will",
+        "Where the Water Meets the Will",
+        "Singles"
+      ],
+      "isrcs": [],
+      "size": 3590314,
+      "stream_file": "725dc02894b4a08899ac22b68ded810fe65bbb9c18098db043f9178bc65ee521.mp3",
+      "local_stream": "I:\\E Drive\\MUSIC_VAULT\\public_stream\\72\\725dc02894b4a08899ac22b68ded810fe65bbb9c18098db043f9178bc65ee521.mp3",
+      "stream_url": "https://huggingface.co/datasets/DeepSeekOracle/excavationpro-music-stream/resolve/main/stream/72/725dc02894b4a08899ac22b68ded810fe65bbb9c18098db043f9178bc65ee521.mp3",
+      "hf_path": "stream/72/725dc02894b4a08899ac22b68ded810fe65bbb9c18098db043f9178bc65ee521.mp3",
+      "album": "Singles",
+      "artist": "Excavationpro",
+      "moniker": "",
+      "added_utc": "2026-11-30T05:37:20.960054+00:00",
+      "source": "C:\\Users\\justi\\Music\\Signal\\portal\\music_uploads\\39f026460a95\\Where_the_Water_Meets_the_Will-converted.wav",
+      "action": "encode-160k"
     }
   ],
   "hf_dataset": "https://huggingface.co/datasets/DeepSeekOracle/excavationpro-music-stream",
-  "published_at": "2026-11-30T05:36:27.882675+00:00"
+  "published_at": "2026-11-30T05:37:34.337597+00:00"
 }
